@@ -2,7 +2,7 @@
 
 A smart home network in which IoT sensors trigger automated actions on their own: motion switches on a light, opening the door starts a security camera, and smoke starts a fire sprinkler and a siren. Built in Cisco Packet Tracer as the final project for **Networking Operating Systems & IoT Networks (BAI0176)**. Grade: **5 (excellent)**.
 
-![Network topology](images/topology.png)
+![Network topology](01-topology.png)
 
 ## What it does
 
@@ -78,9 +78,9 @@ ip dhcp pool HOME-IOT
 | File | Contents |
 | --- | --- |
 | `SmartHome_IoT_GabrielOyibo.pkt` | Packet Tracer project |
-| `docs/Documentation.pdf` | Full project documentation |
-| `docs/Presentation.pdf` | Presentation slides |
-| `images/topology.png` | Network topology screenshot |
+| `Smart Home IoT Network – Project Documentation (BAI0176).docx` | Full project documentation (Word) |
+| `Smart Home IoT Network – Presentation.pptx` | Presentation slides (PowerPoint) |
+| `01-topology.png` | Network topology screenshot |
 
 ## Author
 
